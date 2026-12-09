@@ -2,7 +2,7 @@
   "name": "x3dvalidate2",
   "author": "John Carlson, Yottzumm, coderextreme",
   "license": "BSD 2-Clause License",
-  "version": "13.0.4",
+  "version": "13.0.5",
   "main": "index.js",
   "type": "module",
   "description": "X3D JSON validation tool, with X3D 4. that uses Ajv and X3D JSON schema, use from command line with npx x3dvalidate2 JSON_file1 JSON_file2 ...",
