@@ -2,7 +2,7 @@
   "name": "x3dvalidate2",
   "author": "John Carlson, Yottzumm, coderextreme",
   "license": "BSD 2-Clause License",
-  "version": "13.0.2",
+  "version": "13.0.3",
   "main": "index.js",
   "type": "module",
   "description": "X3D JSON validation tool, with X3D 4. that uses Ajv and X3D JSON schema, use from command line with npx x3dvalidate2 JSON_file1 JSON_file2 ...",
@@ -27,7 +27,7 @@
     "x3dvalidate": "bin/x3dvalidate.js"
   },
   "scripts": {
-    "publish": "npm publish --access public",
+    "publish": "npm stage publish",
     "localtest": "node test/app.js",
     "test": "node ./index.js examples/abox.json",
     "failtest": "node ./index.js --fullreport examples.bad/HelloWorldProgramOutput.json --fullreport examples.bad/HelloWorldProgramOutput2.json"
