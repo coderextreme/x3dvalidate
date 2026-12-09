@@ -1,5 +1,5 @@
 # x3dvalidate
-Validate JSON files (.x3dj or .json) against X3D JSON schema version 4.0 with Ajv
+Validate JSON files (.x3dj or .json) against X3D JSON schema version 4.1 with Ajv
 
 Node.js is a requirement: Download from https://nodejs.org/
 
@@ -12,10 +12,10 @@ npm install -g x3dvalidate2
 node index.js examples/*.json    # use your own .x3dj or .json files (any extension works)
 node test/app.js # simple test app
 ```
-In production mode, x3dvalidate is a full npx program (an npm module), thus you can run:
+In production mode, x3dvalidate2 is a full npx program (an npm module), thus you can run:
 
 ```bash
-npx x3dvalidate2 file1.json file2.json ...
+npx x3dvalidate2 file1.json file2.x3dj ...
 # NOTE:  I've had good luck specifying the full path to the JSON file(s)
 ```
 

@@ -2,10 +2,10 @@
   "name": "x3dvalidate2",
   "author": "John Carlson, Yottzumm, coderextreme",
   "license": "BSD 2-Clause License",
-  "version": "13.0.6",
-  "main": "index.js",
+  "version": "13.0.7",
+  "main": "x3dvalidate2",
   "type": "module",
-  "description": "X3D JSON validation tool, with X3D 4. that uses Ajv and X3D JSON schema, use from command line with npx x3dvalidate2 JSON_file1 JSON_file2 ...",
+  "description": "X3D JSON validation tool, with X3D 4.1 that uses Ajv and X3D JSON schema, use from command line with npx x3dvalidate2 JSON_file1 JSON_file2 ...",
   "repository": {
     "type": "git",
     "url": "git+ssh://git@github.com/coderextreme/x3dvalidate.git"
@@ -24,7 +24,7 @@
     "ajv-i18n": "4.2.0"
   },
   "bin": {
-    "x3dvalidate": "bin/x3dvalidate.js"
+    "x3dvalidate2": "bin/x3dvalidate2.js"
   },
   "scripts": {
     "publish": "npm stage publish",
