@@ -2,13 +2,13 @@
   "name": "x3dvalidate2",
   "author": "John Carlson, Yottzumm, coderextreme",
   "license": "BSD 2-Clause License",
-  "version": "13.0.1",
-  "main": "x3dvalidate",
+  "version": "13.0.2",
+  "main": "index.js",
   "type": "module",
-  "description": "X3D JSON validation tool, with X3D 4. that uses Ajv and X3D JSON schema, use from command line with npx x3dvalidate JSON_file1 JSON_file2 ...",
+  "description": "X3D JSON validation tool, with X3D 4. that uses Ajv and X3D JSON schema, use from command line with npx x3dvalidate2 JSON_file1 JSON_file2 ...",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/coderextreme/x3dvalidate.git"
+    "url": "git@github.com:coderextreme/x3dvalidate.git"
   },
   "keywords": [
     "JSON",
@@ -18,13 +18,10 @@
     "X3D"
   ],
   "dependencies": {
-    "@hyperjump/json-schema": "1.18.0",
-    "@hyperjump/json-schema-errors": "1.0.1",
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1",
     "ajv-formats-draft2019": "1.6.1",
-    "ajv-i18n": "4.2.0",
-    "better-ajv-errors": "2.0.3"
+    "ajv-i18n": "4.2.0"
   },
   "bin": {
     "x3dvalidate": "bin/x3dvalidate.js"
@@ -32,11 +29,11 @@
   "scripts": {
     "publish": "npm publish --access public",
     "localtest": "node test/app.js",
-    "test": "node ./x3dvalidate.js examples/abox.json",
-    "failtest": "node ./x3dvalidate.js --fullreport examples.bad/HelloWorldProgramOutput.json --fullreport examples.bad/HelloWorldProgramOutput2.json"
+    "test": "node ./index.js examples/abox.json",
+    "failtest": "node ./index.js --fullreport examples.bad/HelloWorldProgramOutput.json --fullreport examples.bad/HelloWorldProgramOutput2.json"
   },
   "bugs": {
     "url": "https://github.com/coderextreme/x3dvalidate/issues"
   },
-  "homepage": "https://www.npmjs.com/package/x3dvalidate"
+  "homepage": "https://www.npmjs.com/package/x3dvalidate2"
 }
