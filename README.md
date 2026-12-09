@@ -8,14 +8,14 @@ First install node.js and git. Download and install node.js from https://nodejs.
 ```bash
 git clone https://github.com/coderextreme/x3dvalidate
 cd x3dvalidate
-npm install -g x3dvalidate
-node x3dvalidate.js examples/*.json    # use your own .x3dj or .json files (any extension works)
+npm install -g x3dvalidate2
+node index.js examples/*.json    # use your own .x3dj or .json files (any extension works)
 node test/app.js # simple test app
 ```
 In production mode, x3dvalidate is a full npx program (an npm module), thus you can run:
 
 ```bash
-npx x3dvalidate file1.json file2.json ...
+npx x3dvalidate2 file1.json file2.json ...
 # NOTE:  I've had good luck specifying the full path to the JSON file(s)
 ```
 
@@ -23,7 +23,7 @@ For folders, I recommend using find and xargs on Linux/MacOS/Git for Windows/Git
 
 Example:
 ```bash
-find ./examples -type f -name "*.json" -print0 | xargs -0 npx x3dvalidate
+find ./examples -type f -name "*.json" -print0 | xargs -0 npx x3dvalidate2
 ```
 
 On Windows 10 (11?),
@@ -53,5 +53,5 @@ For MacOS, install node.js, homebrew and git.  Before running the commands above
 $ brew install git
 ```
 
-in Terminal.  Or git should be available in developer command tools from Apple. I was able to run node.js after installign the MacOS package from https://nodejs.org.  Homebrew requires your password to install.
+in Terminal.  Or git should be available in developer command tools from Apple. I was able to run node.js after installing the MacOS package from https://nodejs.org.  Homebrew requires your password to install.
 
