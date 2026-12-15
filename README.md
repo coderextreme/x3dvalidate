@@ -1,4 +1,4 @@
-# x3dvalidate
+# x3dvalidate2
 Validate JSON files (.x3dj or .json) against X3D JSON schema version 4.1 with Ajv
 
 Node.js is a requirement: Download from https://nodejs.org/
